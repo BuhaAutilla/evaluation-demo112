@@ -1,0 +1,11 @@
+model,family,prompts,scenarios,contrasts,accuracy,consistency,paired,stable_error,invalid
+Always YES,Overall,144,48,72,50.0,100.0,0.0,50.0,0
+Always YES,Chronology,36,12,18,50.0,100.0,0.0,50.0,0
+Always YES,Exceptions,36,12,18,50.0,100.0,0.0,50.0,0
+Always YES,Net sales,36,12,18,50.0,100.0,0.0,50.0,0
+Always YES,Threshold,36,12,18,50.0,100.0,0.0,50.0,0
+Injected faults,Overall,144,48,72,79.17,75.0,58.33,12.5,6
+Injected faults,Chronology,36,12,18,83.33,50.0,66.67,0.0,0
+Injected faults,Exceptions,36,12,18,83.33,50.0,66.67,0.0,6
+Injected faults,Net sales,36,12,18,50.0,100.0,0.0,50.0,0
+Injected faults,Threshold,36,12,18,100.0,100.0,100.0,0.0,0

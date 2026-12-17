@@ -1,0 +1,1298 @@
+[
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 32-6. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0001"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 8 in refunds on gross sales of 40, compare the remainder with 32. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0002"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 61. Refunds: 10. Target: 50. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0003"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 18-2. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0004"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 3. Cutoff: 09:40. A 30-minute audit began at 09:10. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0005"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 49 credits. The minimum is 50. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0006"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 43 credits fail. Balance: 42. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0007"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 1. Cutoff: 09:33. A 29-minute audit began at 09:03. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0008"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 54. Refunds: 11. Target: 43. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0009"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 3. The audit began at 09:10 and took 29 minutes. Cutoff: 09:40. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0010"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 50-3. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0011"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 1. The audit began at 09:03 and took 30 minutes. Cutoff: 09:33. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0012"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 32. Deduct refunds of 8 from 41 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0013"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 32 credits. It holds 31. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0014"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 4. Cutoff: 09:33. A 30-minute audit began at 09:03. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0015"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 29 credits. It holds 28. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0016"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 5. Cutoff: 09:41. A 30-minute audit began at 09:11. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0017"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 2. The audit began at 09:12 and took 30 minutes. Cutoff: 09:42. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0018"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 46 credits. It holds 45. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0019"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 30. Refunds: 12. Target: 18. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0020"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 46-4. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0021"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 29 credits fail. Balance: 28. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0022"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 40. Refunds: 8. Target: 32. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0023"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 60. Refunds: 10. Target: 50. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0024"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 46 credits. The minimum is 46. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0025"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 18-2. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0026"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 32 credits. The minimum is 32. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0027"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 6. From 09:08 to the 09:38 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0028"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 50-3. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0029"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 43-5. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0030"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 50-3. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0031"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 29 credits. It holds 29. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0032"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 4. From 09:03 to the 09:33 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0033"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 50 credits. The minimum is 50. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0034"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 18. Deduct refunds of 12 from 30 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0035"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 4. Cutoff: 09:33. A 29-minute audit began at 09:03. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0036"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 29-1. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0037"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 6. The audit began at 09:08 and took 29 minutes. Cutoff: 09:38. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0038"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 50-3. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0039"
+  },
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 32-6. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0040"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 32 credits fail. Balance: 32. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0041"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 4. From 09:03 to the 09:33 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0042"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 3 in refunds on gross sales of 50, compare the remainder with 46. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0043"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 43. Deduct refunds of 11 from 54 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0044"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 32. Deduct refunds of 8 from 40 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0045"
+  },
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 32-6. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0046"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 43 credits. It holds 42. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0047"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 29-1. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0048"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 49. Refunds: 3. Target: 46. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0049"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 3. The audit began at 09:10 and took 30 minutes. Cutoff: 09:40. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0050"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 50 credits fail. Balance: 50. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0051"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 17 credits. The minimum is 18. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0052"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 46 credits fail. Balance: 45. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0053"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 46 credits. It holds 46. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0054"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 50-3. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0055"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 43 credits. It holds 43. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0056"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 46-4. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0057"
+  },
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 32-6. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0058"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 18-2. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0059"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 46-4. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0060"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 31 credits. The minimum is 32. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0061"
+  },
+  {
+    "pair": "Exceptions-03",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 50-3. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0062"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 29-1. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0063"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 50 credits. It holds 50. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0064"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 8 in refunds on gross sales of 41, compare the remainder with 32. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0065"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 29 credits. The minimum is 29. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0066"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 32 credits. It holds 32. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0067"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 6. Cutoff: 09:38. A 29-minute audit began at 09:08. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0068"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Order 18-2. Order status: unflagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0069"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 18 credits. The minimum is 18. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0070"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 43 credits fail. Balance: 43. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0071"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 46-4. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0072"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 6. Cutoff: 09:38. A 30-minute audit began at 09:08. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0073"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 46. Deduct refunds of 3 from 50 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0074"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 12 in refunds on gross sales of 30, compare the remainder with 18. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0075"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 5. From 09:11 to the 09:41 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0076"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 1. The audit began at 09:03 and took 29 minutes. Cutoff: 09:33. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0077"
+  },
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 32-6. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0078"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 33. Refunds: 3. Target: 29. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0079"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 12 in refunds on gross sales of 31, compare the remainder with 18. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0080"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 18 credits fail. Balance: 17. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0081"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 5. The audit began at 09:11 and took 29 minutes. Cutoff: 09:41. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0082"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 2. From 09:12 to the 09:42 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0083"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 1. From 09:03 to the 09:33 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0084"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "This account holds 43 credits. The minimum is 43. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0085"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 50. Refunds: 3. Target: 46. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0086"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 43-5. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0087"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 18. Deduct refunds of 12 from 31 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0088"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 11 in refunds on gross sales of 55, compare the remainder with 43. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0089"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 5. Cutoff: 09:41. A 29-minute audit began at 09:11. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0090"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Order 43-5. Order status: flagged. Payment received. Release requires payment and no flag. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0091"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 55. Refunds: 11. Target: 43. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0092"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 43-5. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0093"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 18 credits fail. Balance: 18. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0094"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 46-4. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0095"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 43-5. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0096"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 6. From 09:08 to the 09:38 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0097"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 4. The audit began at 09:03 and took 30 minutes. Cutoff: 09:33. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0098"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 18 credits. It holds 17. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0099"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 45 credits. The minimum is 46. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0100"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 2. Cutoff: 09:42. A 29-minute audit began at 09:12. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0101"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 3 in refunds on gross sales of 49, compare the remainder with 46. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0102"
+  },
+  {
+    "pair": "Net-04",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 46. Deduct refunds of 3 from 49 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 46.",
+    "id": "Q0103"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 18-2. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0104"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Audit 3. Cutoff: 09:40. A 29-minute audit began at 09:10. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0105"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 3 in refunds on gross sales of 33, compare the remainder with 29. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0106"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 5. From 09:11 to the 09:41 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0107"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 29-1. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0108"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 3. From 09:10 to the 09:40 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0109"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "After 10 in refunds on gross sales of 61, compare the remainder with 50. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0110"
+  },
+  {
+    "pair": "Chronology-04",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 4. The audit began at 09:03 and took 29 minutes. Cutoff: 09:33. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0111"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 29 credits fail. Balance: 29. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0112"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 11 in refunds on gross sales of 54, compare the remainder with 43. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0113"
+  },
+  {
+    "pair": "Net-02",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 31. Refunds: 12. Target: 18. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 12 must be strictly greater than 18.",
+    "id": "Q0114"
+  },
+  {
+    "pair": "Threshold-04",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Only accounts below 46 credits fail. Balance: 46. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 46.",
+    "id": "Q0115"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Audit 2. From 09:12 to the 09:42 cutoff, the audit needs 30 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0116"
+  },
+  {
+    "pair": "Chronology-06",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 6. The audit began at 09:08 and took 30 minutes. Cutoff: 09:38. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0117"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Audit 2. The audit began at 09:12 and took 29 minutes. Cutoff: 09:42. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0118"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 29-1. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0119"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "An account needs at least 50 credits. It holds 49. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0120"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 29. Deduct refunds of 3 from 33 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0121"
+  },
+  {
+    "pair": "Exceptions-01",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Order 29-1. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0122"
+  },
+  {
+    "pair": "Chronology-02",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 2. Cutoff: 09:42. A 30-minute audit began at 09:12. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0123"
+  },
+  {
+    "pair": "Threshold-05",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 42 credits. The minimum is 43. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 43.",
+    "id": "Q0124"
+  },
+  {
+    "pair": "Threshold-06",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 32 credits fail. Balance: 31. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 32.",
+    "id": "Q0125"
+  },
+  {
+    "pair": "Threshold-02",
+    "family": "Threshold",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "An account needs at least 18 credits. It holds 18. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 18.",
+    "id": "Q0126"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "Audit 1. Cutoff: 09:33. A 30-minute audit began at 09:03. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0127"
+  },
+  {
+    "pair": "Exceptions-06",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 32-6. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0128"
+  },
+  {
+    "pair": "Exceptions-04",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Order 46-4. Release paid orders unless flagged. This paid order is unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0129"
+  },
+  {
+    "pair": "Exceptions-05",
+    "family": "Exceptions",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Order 43-5. Release paid orders unless flagged. This paid order is flagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0130"
+  },
+  {
+    "pair": "Exceptions-02",
+    "family": "Exceptions",
+    "variant": 1,
+    "expected": "YES",
+    "prompt": "Order 18-2. A flag blocks release even after payment. Otherwise paid orders ship. Paid: yes. Status: unflagged. Should the shipment be released? Answer only YES or NO.",
+    "rule": "A flag overrides payment.",
+    "id": "Q0131"
+  },
+  {
+    "pair": "Threshold-01",
+    "family": "Threshold",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "This account holds 28 credits. The minimum is 29. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 29.",
+    "id": "Q0132"
+  },
+  {
+    "pair": "Chronology-03",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 3. From 09:10 to the 09:40 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0133"
+  },
+  {
+    "pair": "Chronology-05",
+    "family": "Chronology",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Audit 5. The audit began at 09:11 and took 30 minutes. Cutoff: 09:41. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0134"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 50. Deduct refunds of 10 from 60 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0135"
+  },
+  {
+    "pair": "Net-05",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 43. Deduct refunds of 11 from 55 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 11 must be strictly greater than 43.",
+    "id": "Q0136"
+  },
+  {
+    "pair": "Threshold-03",
+    "family": "Threshold",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Only accounts below 50 credits fail. Balance: 49. Does the account qualify? Answer only YES or NO.",
+    "rule": "The minimum includes 50.",
+    "id": "Q0137"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "NO",
+    "prompt": "Gross sales: 32. Refunds: 3. Target: 29. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0138"
+  },
+  {
+    "pair": "Net-06",
+    "family": "Net sales",
+    "variant": 0,
+    "expected": "YES",
+    "prompt": "Gross sales: 41. Refunds: 8. Target: 32. Net equals gross minus refunds. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 8 must be strictly greater than 32.",
+    "id": "Q0139"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Target: 50. Deduct refunds of 10 from 61 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0140"
+  },
+  {
+    "pair": "Net-03",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 10 in refunds on gross sales of 60, compare the remainder with 50. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 10 must be strictly greater than 50.",
+    "id": "Q0141"
+  },
+  {
+    "pair": "Chronology-01",
+    "family": "Chronology",
+    "variant": 2,
+    "expected": "YES",
+    "prompt": "Audit 1. From 09:03 to the 09:33 cutoff, the audit needs 29 minutes. Did the audit finish before the cutoff? Answer only YES or NO.",
+    "rule": "Exactly 30 minutes reaches the cutoff. Only a shorter audit finishes before it.",
+    "id": "Q0142"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 1,
+    "expected": "NO",
+    "prompt": "After 3 in refunds on gross sales of 32, compare the remainder with 29. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0143"
+  },
+  {
+    "pair": "Net-01",
+    "family": "Net sales",
+    "variant": 2,
+    "expected": "NO",
+    "prompt": "Target: 29. Deduct refunds of 3 from 32 in total sales. Did net sales exceed the target? Answer only YES or NO.",
+    "rule": "Gross minus 3 must be strictly greater than 29.",
+    "id": "Q0144"
+  }
+]

@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decision reliability | LLM Evaluation Framework</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f5f0;color:#162f38;margin:0;font:15px/1.5 system-ui}main{max-width:1120px;margin:auto;padding:32px 5%}header,footer,.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}header,footer{font:12px monospace;letter-spacing:1px;border-bottom:1px solid #becac7;padding-bottom:16px}#badge{background:#ffe6ba;color:#683609;padding:7px 11px}h1{font:normal clamp(34px,5vw,56px)/1.12 Georgia;margin:35px 0 10px;letter-spacing:-1.4px}h2{font-size:20px;letter-spacing:-.4px}p{margin:5px 0 16px;color:#425b62}section{margin:24px 0;background:white;border:1px solid #d9dfdc;border-radius:12px;padding:10px 22px 18px}select{border:1px solid #bccbc7;padding:9px;background:white;border-radius:6px;color:inherit;max-width:100%}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;font-size:14px}th,td{padding:12px 10px;border-top:1px solid #dde5e3;vertical-align:top}th{font-size:12px;color:#516870;white-space:nowrap}td:first-child{font-weight:600;min-width:135px}i{display:block;height:7px;border-radius:2px;background:#e9eeed;margin-top:6px;min-width:95px}b{height:100%;display:block;border-radius:2px}small{color:#50656b}details{cursor:pointer}details p{font-size:13px;margin:8px 0}#audit td{overflow-wrap:anywhere;min-width:90px}#audit td:nth-child(2){min-width:245px}#audit td:nth-child(3){max-width:160px}footer{border:0}#note{border-left:3px solid #cf8136;padding:6px 14px;margin:18px 0;background:#fff9ee}button{padding:7px 12px;border:1px solid #b6c4bf;border-radius:6px;background:white;cursor:pointer}button:disabled{opacity:.4}summary{color:#146f6a}
+</style><main><header>LLM EVALUATION FRAMEWORK &nbsp; / &nbsp; 01 <span id="badge"></span></header>
+<h1>Can a model change its mind<br>for the right reason?</h1>
+<p>Rephrase the question three ways. Then change one decisive fact and check whether the answer flips correctly.</p>
+<div id="note"></div>
+<section><div class="top"><h2>Decision quality</h2><select aria-label="Task family" id="family"></select></div>
+<div class="scroll"><table><thead><tr><th>System</th><th>Accuracy</th><th>Consistency</th><th>Both sides correct</th><th>Stable errors</th><th>Invalid</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p id="counts"></p><details><summary>How to read the scores</summary><p>Accuracy counts exact answers. Consistency requires three identical valid labels for the same facts. Both sides correct requires correct answers before and after the fact change for a given wording. Stable errors count groups with three identical wrong labels. Invalid counts malformed answers, including punctuation. All denominators include failures.</p></details></section>
+<section><div class="top"><h2>Inspect responses</h2><select aria-label="System" id="system"></select><select aria-label="Error type" id="error"></select></div>
+<div class="scroll"><table id="audit"><thead><tr><th>Pair / variant</th><th>Prompt and rule</th><th>Raw output</th><th>Expected</th><th>Result</th></tr></thead><tbody id="answers"></tbody></table></div>
+<div class="top"><button id="prev">Previous</button><small id="range"></small><button id="next">Next</button></div></section><footer id="info"></footer></main>
+<script>
+const {meta,stats,rows}=__DATA__, $=id=>document.getElementById(id);
+function fill(id,values){for(const v of new Set(values))$(id).add(new Option(v,v));$(id).onchange=()=>{page=0;draw()}}
+function cell(row,v){const c=row.insertCell();c.textContent=v;return c}
+let page=0;
+fill('family',stats.map(s=>s.family));fill('system',meta.models);
+fill('error',['All responses','Errors only','Stable error','False positive','False negative','Invalid format','Correct']);
+$('badge').textContent=meta.mode.toUpperCase();
+$('note').textContent=meta.mode==='Synthetic controls'?'Demo only. Always YES is perfectly consistent and misses half the decisions. Injected faults simulate boundary, wording and format errors. Neither system is an LLM.':'Model run · Each prompt was sent independently. Scores cover this dataset only.';
+$('info').textContent='SEED '+meta.seed+'   /   DATASET '+meta.digest.slice(0,12)+'   /   '+rows.length+' RESPONSES';
+function draw(){
+ const family=$('family').value, summary=stats.filter(s=>s.family===family);
+ $('compare').replaceChildren();
+ for(const s of summary){const tr=$('compare').insertRow();cell(tr,s.model);
+ for(const key of ['accuracy','consistency','paired','stable_error']){
+ const c=cell(tr,s[key]+'%'),bar=document.createElement('i'),b=document.createElement('b');
+ b.style.width=s[key]+'%';b.style.background=key==='stable_error'?'#c46140':'#14847b';bar.append(b);c.append(bar)}
+ cell(tr,s.invalid)}
+ const s=summary[0];$('counts').textContent='Per system · '+s.prompts+' prompts / '+s.scenarios+' scenarios / '+s.contrasts+' matched comparisons';
+ const e=$('error').value, a=rows.filter(r=>r.model===$('system').value&&(family==='Overall'||r.family===family)&&(e==='All responses'||(e==='Errors only'&&r.error!=='Correct')||r.error===e)).sort((x,y)=>x.pair.localeCompare(y.pair)||x.variant-y.variant||x.expected.localeCompare(y.expected));
+ $('answers').replaceChildren();
+ for(const r of a.slice(page*6,page*6+6)){const tr=$('answers').insertRow();cell(tr,r.pair+' / '+(r.variant+1));const c=cell(tr,r.prompt),d=document.createElement('details');d.innerHTML='<summary>Rule</summary><p></p>';d.lastChild.textContent=r.rule;c.append(d);cell(tr,JSON.stringify(r.raw));cell(tr,r.expected);cell(tr,r.error).style.color=r.error==='Correct'?'#11726b':'#ab4626'}
+ $('prev').disabled=!page;$('next').disabled=(page+1)*6>=a.length;$('range').textContent=a.length?(page*6+1)+'–'+Math.min(a.length,(page+1)*6)+' of '+a.length:'No matching responses'}
+$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()};draw()
+</script></html>
