@@ -7,6 +7,23 @@ A shipment is paid and flagged. A flag blocks release. Rewording the rule should
 
 This Python benchmark tests observable decisions. Each request carries one standalone prompt. Scoring uses explicit rules, with no judge model or private records.
 
+## First experiment · 288 model responses
+
+**Allowing a single trailing period reversed the accuracy ranking.** Both models answered all 144 prompts. With the original exact-label rule, Qwen led by 6 correct answers. Allowing YES. and NO. gave Llama a lead of 10. This post-hoc check uses the same outputs and keeps every other rejection rule intact.
+
+| Model | Strict accuracy | Optional period | Invalid, strict → relaxed | Both sides correct, strict → relaxed |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen 2.5 0.5B | 57/144 (39.58%) | 64/144 (44.44%) | 30 → 14 | 0/72 → 0/72 |
+| Llama 3.2 1B | 51/144 (35.42%) | 74/144 (51.39%) | 43 → 0 | 3/72 → 5/72 |
+
+**The clearest failure was independent of punctuation.** Both systems answered YES to all 36 shipping questions. Each achieved 100% consistency, 50% accuracy and zero correct pairs in that family. A dashboard tracking only consistency would miss every blocked shipment.
+
+For an exact-output interface, keep the strict metric. For decision quality, report format failures separately and inspect matched pairs. Neither model reliably handled both sides of the changes. These results describe a single small, English-only run with different quantizations and a 24-token output limit. Some longer replies may be truncated. They cannot establish a general model ranking.
+
+[Workflow run](https://github.com/BuhaAutilla/evaluation-demo112/actions/runs/49959369271) · [Scores by family](study/summary.csv) · [Inspect answers](study/answers.csv) · [Model digests](study/models.json) · [Raw responses](study/responses.jsonl)
+
+Download [report.html](study/report.html) and open it in a browser to filter errors. Run `python sensitivity.py` to reproduce both scoring policies offline.
+
 ## Run in under a minute
 
 Python 3.10+ with the standard library. Run from the project root.
@@ -50,7 +67,7 @@ Malformed answers fail correctness and consistency. Stable error takes precedenc
 
 ## Calibration results
 
-These numbers come from synthetic controls. No model measurements are bundled.
+These numbers come from synthetic controls. The measured model results are reported separately above.
 
 | Control | Accuracy | Consistency | Both sides correct | Stable errors | Invalid |
 | --- | ---: | ---: | ---: | ---: | ---: |

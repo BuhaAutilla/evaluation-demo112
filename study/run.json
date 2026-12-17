@@ -1,0 +1,13 @@
+{
+  "mode": "Model run",
+  "models": [
+    "qwen2.5:0.5b",
+    "llama3.2:1b"
+  ],
+  "seed": 42,
+  "pairs": 6,
+  "temperature": 0,
+  "version": 1,
+  "digest": "01dd3a7375ced8f8018cfe4af846622eadf4f77d3e56ea3a45ec3c3585166764",
+  "endpoint": "http://127.0.0.1:11434/v1"
+}

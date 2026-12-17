@@ -1,0 +1,11 @@
+model,family,prompts,scenarios,contrasts,accuracy,consistency,paired,stable_error,invalid
+llama3.2:1b,Overall,144,48,72,35.42,31.25,4.17,16.67,43
+llama3.2:1b,Chronology,36,12,18,27.78,0.0,11.11,0.0,18
+llama3.2:1b,Exceptions,36,12,18,50.0,100.0,0.0,50.0,0
+llama3.2:1b,Net sales,36,12,18,16.67,0.0,0.0,0.0,24
+llama3.2:1b,Threshold,36,12,18,47.22,25.0,5.56,16.67,1
+qwen2.5:0.5b,Overall,144,48,72,39.58,47.92,0.0,25.0,30
+qwen2.5:0.5b,Chronology,36,12,18,47.22,91.67,0.0,50.0,1
+qwen2.5:0.5b,Exceptions,36,12,18,50.0,100.0,0.0,50.0,0
+qwen2.5:0.5b,Net sales,36,12,18,27.78,0.0,0.0,0.0,17
+qwen2.5:0.5b,Threshold,36,12,18,33.33,0.0,0.0,0.0,12
